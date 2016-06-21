@@ -23,5 +23,6 @@ Welcome to the SimDataGen wiki!
 |:----:|:----:|:-----:|
 |Visualization for the data in the database| Done |
 |Changing the parameters of an existing well| Done |
-|Adding a new well with custom parameters| - |
+|Adding a new well with custom parameters| Done |
+|Displaying existing wells and their information| - |
 |Adding an error scenario| - |
