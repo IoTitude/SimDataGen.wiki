@@ -25,5 +25,5 @@ Welcome to the SimDataGen wiki!
 |Changing the parameters of an existing well| Done |
 |Adding a new well with custom parameters| Done |
 |Displaying existing wells and their information| - |
-|Removing extra wells| - |
+|Removing extra wells| Done |
 |Adding an error scenario| - |
