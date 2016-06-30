@@ -30,3 +30,4 @@ Welcome to the SimDataGen wiki!
 
 ##Class diagram
 
+[[https://github.com/IoTitude/SimDataGen/wiki/images/SimDataGen_class_diagram_relation.png]]
