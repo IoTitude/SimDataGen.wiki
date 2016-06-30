@@ -33,14 +33,13 @@ Welcome to the SimDataGen wiki!
 ###Class diagram
 [[https://github.com/IoTitude/SimDataGen/wiki/images/SimDataGen_class_diagram_relation.png]]
 
-####installation structure
-Installation begins when the user runs the installation_sdg.sh shell script, this script runs a python file (sdg_install.py)
-which asks the user information required to connect to a Cassandra database, after that the script creates a file from which
-the database_connect file requests infromation.
+####Installation structure
+Installation begins when the user runs the installation_sdg.sh shell script, this script runs a python file (sdg_install.py)which asks the user information required to connect to a Cassandra database,
+after that the script creates a file from which the database_connect file requests information.
 
 ####Starting structure
 The program is started by running start_sdg.sh shell script, which, in turn starts SDG_main.py file.
 SDG_main serves as the programs UI and asks the user to input a number corresponding to the desired functionality.
-SDG_main rejects all other inputs until the 10 well simulation is started, this simulation starts 10 pre-defined wells in a separate thread
-and starts updating their infromation to the Cassandra database.
+SDG_main rejects all other inputs until the 10 well simulation is started, this simulation starts 10 predefined wells in a separate thread
+and starts updating their information to the Cassandra database.
 
