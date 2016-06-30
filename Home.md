@@ -34,7 +34,7 @@ Welcome to the SimDataGen wiki!
 [[https://github.com/IoTitude/SimDataGen/wiki/images/SimDataGen_class_diagram_relation.png]]
 
 ###Installation structure
-Installation begins when the user runs the installation_sdg.sh shell script, this script runs a python file (sdg_install.py)which asks the user information required to connect to a Cassandra database,
+Installation begins when the user runs the installation_sdg.sh shell script, this script runs a python file (sdg_install.py) which asks the user information required to connect to a Cassandra database,
 after that the script creates a file from which the database_connect file requests information.
 
 ###Starting structure
