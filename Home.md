@@ -27,3 +27,6 @@ Welcome to the SimDataGen wiki!
 |Displaying existing wells and their information| Done |
 |Removing extra wells| Done |
 |Adding an error scenario| Done |
+
+##Class diagram
+
