@@ -48,3 +48,11 @@ Once the user has started the simulation, it becomes possible to alter the simul
 
 #####Changing delay time
 By using this feature the user can alter the gap in time between each update cycle in the database (default: 5 seconds). The program asks the user to input a value in full seconds and alters the delay time accordingly.
+
+#####Simulation animation
+Starts a Matplotlib figure that shows the water surface level in every active well
+
+#####Changing a well's parameters
+The program asks the user which parameter and the value they wish to change and then changes it
+
+#####Changing a well's parameters
