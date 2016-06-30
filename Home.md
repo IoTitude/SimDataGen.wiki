@@ -55,4 +55,14 @@ Starts a Matplotlib figure that shows the water surface level in every active we
 #####Changing a well's parameters
 The program asks the user which parameter and the value they wish to change and then changes it
 
-#####Changing a well's parameters
+#####Adding a new well
+Utilizes user input to create a new well with defined parameters
+
+#####Clearing extra wells
+Removes all extra wells added, returning the amount of wells to 10
+
+#####Display well data
+Displays general information regarding each well, the user can then request more specific information from a single well
+
+#####Error mode
+Enables error mode, where the user can can cause malfunctions in the wells. Currently only an overflow malfunction is supported, this causes the water's surface level to rise beyond it's intended amount.
