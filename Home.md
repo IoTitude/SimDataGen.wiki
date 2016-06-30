@@ -46,5 +46,5 @@ and starts updating their information to the Cassandra database.
 ###Other functionality
 Once the user has started the simulation, it becomes possible to alter the simulation in a number of ways.
 
-####Changing delay time
+#####Changing delay time
 By using this feature the user can alter the gap in time between each update cycle in the database (default: 5 seconds). The program asks the user to input a value in full seconds and alters the delay time accordingly.
