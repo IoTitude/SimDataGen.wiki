@@ -30,7 +30,7 @@ Welcome to the SimDataGen wiki!
 
 ##Software structure
 
-###Class diagram
+###Class diagram (OOD)
 [[https://github.com/IoTitude/SimDataGen/wiki/images/SimDataGen_class_diagram_relation.png]]
 
 ###Database configuration
